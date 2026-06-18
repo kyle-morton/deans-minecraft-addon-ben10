@@ -1,16 +1,16 @@
 {
   "format_version": 2,
   "header": {
-    "name": "Ben 10 Add-On - Resource Pack",
+    "name": "Ben 10 Add-On v1.1 - Resource Pack",
     "description": "Ben 10 Add-On: Textures, models, and sounds",
-    "uuid": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "uuid": "c801193c-222e-4938-9224-fcf261d470cc",
     "version": [1, 0, 0],
-    "min_engine_version": [1, 20, 0]
+    "min_engine_version": [1, 21, 0]
   },
   "modules": [
     {
       "type": "resources",
-      "uuid": "e5f6a7b8-c9d0-1234-efab-345678901234",
+      "uuid": "14d2754f-3d08-47a8-a547-feb81c8ec2f9",
       "version": [1, 0, 0]
     }
   ]
