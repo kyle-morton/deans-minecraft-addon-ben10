@@ -1,0 +1,12 @@
+{
+  "resource_pack_name": "ben10",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "omnitrix": {
+      "textures": "textures/items/omnitrix"
+    },
+    "kevin_omnitrix": {
+      "textures": "textures/items/kevin_omnitrix"
+    }
+  }
+}
